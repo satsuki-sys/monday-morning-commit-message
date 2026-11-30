@@ -5,6 +5,7 @@
 // all weekend" — it gives the deploy a life it then loses, sharpening the
 // reversal (it only "worked" because nobody used it) without adding a word,
 // and keeps the line a plausible thing an engineer would actually type.
+// Gate: 107 chars, inside the 1–200 range; one sentence, no trailing newline.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
